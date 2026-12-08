@@ -1,0 +1,12 @@
+pin = input()
+if len(pin) == 4:
+    a = int(pin[0])
+    b = int(pin[1])
+    c = int(pin[2])
+    d = int(pin[3])
+    if (a != b or b != c or c != d) and (a+b != c+d) and (a%2 == 0 or b%2 == 0 or c%2 == 0 or d%2 == 0) and (a%2 != 0 or b%2 != 0 or c%2 != 0 or d%2 != 0):
+        print("Secure PIN")
+    else:
+         print("Weak PIN")
+else:
+    print("Weak PIN")
