@@ -1,0 +1,10 @@
+size = int(input())
+li =list(map(int,input().split()))
+addval = int(input())
+li.append(addval)
+value,position = list(map(int,input().split()))
+li.insert(position,value)
+r = int(input())
+li.remove(r)
+for i in li:
+  print(i,end =" ")
